@@ -1,0 +1,5 @@
+{
+  "train_speaker": "OAF",
+  "test_speaker": "YAF",
+  "accuracy": 0.16142857142857142
+}

@@ -1,0 +1,16 @@
+
+SPEAKER-INDEPENDENT accuracy (train OAF -> test YAF): 16.14%
+              precision    recall  f1-score   support
+
+       angry       0.14      0.09      0.11       200
+     disgust       0.20      1.00      0.34       200
+        fear       0.00      0.00      0.00       200
+       happy       0.00      0.00      0.00       200
+     neutral       0.00      0.00      0.00       200
+         sad       0.03      0.04      0.04       200
+    surprise       0.00      0.00      0.00       200
+
+    accuracy                           0.16      1400
+   macro avg       0.05      0.16      0.07      1400
+weighted avg       0.05      0.16      0.07      1400
+
